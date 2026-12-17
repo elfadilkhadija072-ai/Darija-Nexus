@@ -1,0 +1,10 @@
+.env
+data/raw/doda
+data/processed
+qdrant_storage
+__pycache__/
+*.py[cod]
+node_modules/
+.venv/
+models/
+data/app.db

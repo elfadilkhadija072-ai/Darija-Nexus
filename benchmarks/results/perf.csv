@@ -1,0 +1,5 @@
+num_points,quantization,indexing_s,p50_ms,p95_ms,est_vector_ram_mb,recall_at_5_vs_fp32
+1000,none_fp32,1.386,12.69,70.44,1.465,1.0
+1000,int8_always_ram,0.852,8.14,12.15,0.366,1.0
+10000,none_fp32,5.847,8.83,13.42,14.648,1.0
+10000,int8_always_ram,3.693,7.66,25.31,3.662,0.5333

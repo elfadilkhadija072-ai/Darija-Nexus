@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+:root {
+  --bordeaux: #6E0F2E;
+  --bordeaux-dark: #560A26;
+  --lavender: #DCE3F2;
+  --blush: #F3DDE4;
+  --ink: #201C38;
+}
+
+@theme {
+  --color-bordeaux: #6E0F2E;
+  --color-bordeaux-dark: #560A26;
+  --color-lavender: #DCE3F2;
+  --color-blush: #F3DDE4;
+  --color-ink: #201C38;
+
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  color: var(--ink);
+  background: linear-gradient(135deg, #DCE3F2 0%, #E7E0EC 48%, #F3DDE4 100%);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Subtle Moroccan zellige geometric overlay */
+.zellige-bg {
+  background-image:
+    radial-gradient(circle at 25% 25%, rgba(110, 15, 46, 0.03) 2px, transparent 2px),
+    radial-gradient(circle at 75% 75%, rgba(32, 28, 56, 0.03) 2px, transparent 2px),
+    linear-gradient(45deg, rgba(255, 255, 255, 0.14) 25%, transparent 25%, transparent 75%, rgba(255, 255, 255, 0.14) 75%),
+    linear-gradient(-45deg, rgba(255, 255, 255, 0.14) 25%, transparent 25%, transparent 75%, rgba(255, 255, 255, 0.14) 75%);
+  background-size: 48px 48px;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.62);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.78);
+  border-radius: 12px;
+  box-shadow: 0 8px 28px rgba(32, 28, 56, 0.06);
+}
+
+.glass-pill {
+  background: rgba(255, 255, 255, 0.58);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.75);
+}
+
+/* Dark theme tokens with AA contrast */
+.dark {
+  --ink: #F4F2F7;
+  color: #F4F2F7;
+  background: linear-gradient(135deg, #161326 0%, #22162B 52%, #2B1321 100%);
+}
+
+.dark .glass-card {
+  background: rgba(28, 22, 43, 0.78);
+  border-color: rgba(255, 255, 255, 0.14);
+  color: #F4F2F7;
+}
+
+.dark .glass-pill {
+  background: rgba(28, 22, 43, 0.72);
+  border-color: rgba(255, 255, 255, 0.16);
+  color: #F4F2F7;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

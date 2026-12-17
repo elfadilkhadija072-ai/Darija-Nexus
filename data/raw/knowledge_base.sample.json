@@ -1,0 +1,62 @@
+[
+  {
+    "problem_id": "prob_wifi_01",
+    "problem_fr": "Le Wi-Fi se déconnecte régulièrement ou n'a pas d'accès Internet",
+    "solution": "Redémarrez le routeur pendant 30 secondes, oubliez le réseau Wi-Fi sur l'appareil puis reconnectez-vous. Si le problème persiste, réinitialisez les paramètres réseau.",
+    "category": "network"
+  },
+  {
+    "problem_id": "prob_bank_02",
+    "problem_fr": "L'application bancaire plante ou se ferme au démarrage",
+    "solution": "Mettez à jour l'application depuis le store officiel, videz le cache dans les paramètres et vérifiez que le téléphone n'est pas rooté ou en mode développeur.",
+    "category": "mobile_apps"
+  },
+  {
+    "problem_id": "prob_storage_03",
+    "problem_fr": "Stockage du téléphone saturé empêchant les mises à jour et photos",
+    "solution": "Supprimez les fichiers volumineux et vidéos WhatsApp inutiles, videz le cache des applications et sauvegardez vos photos sur un service cloud ou un PC.",
+    "category": "storage"
+  },
+  {
+    "problem_id": "prob_printer_04",
+    "problem_fr": "L'imprimante apparaît hors ligne et n'imprime plus",
+    "solution": "Vérifiez que l'imprimante et le PC sont sur le même réseau Wi-Fi, videz la file d'attente d'impression et redémarrez le service Spouleur d'impression.",
+    "category": "hardware"
+  },
+  {
+    "problem_id": "prob_winupdate_05",
+    "problem_fr": "La mise à jour Windows reste bloquée ou échoue avec une erreur",
+    "solution": "Exécutez l'utilitaire de résolution des problèmes Windows Update, libérez au moins 15 Go d'espace disque et redémarrez le PC avant de relancer la mise à jour.",
+    "category": "os"
+  },
+  {
+    "problem_id": "prob_slowpc_06",
+    "problem_fr": "L'ordinateur est très lent au démarrage et lors de l'utilisation",
+    "solution": "Désactivez les applications inutiles au démarrage dans le Gestionnaire des tâches, vérifiez l'espace libre sur le disque système et lancez une analyse antivirus.",
+    "category": "performance"
+  },
+  {
+    "problem_id": "prob_password_07",
+    "problem_fr": "Mot de passe oublié empêchant l'accès au compte",
+    "solution": "Utilisez l'option 'Mot de passe oublié' pour recevoir un code de réinitialisation par SMS ou e-mail de secours, puis choisissez un nouveau mot de passe robuste.",
+    "category": "account"
+  },
+  {
+    "problem_id": "prob_nosound_08",
+    "problem_fr": "Aucun son ne sort des haut-parleurs ou du casque",
+    "solution": "Vérifiez le périphérique de sortie audio sélectionné, assurez-vous que le volume n'est pas coupé et mettez à jour ou réinstallez le pilote audio.",
+    "category": "audio"
+  },
+  {
+    "problem_id": "prob_battery_09",
+    "problem_fr": "La batterie du téléphone se décharge très rapidement",
+    "solution": "Consultez l'utilisation de la batterie pour repérer les applications énergivores, réduisez la luminosité et désactivez la localisation en arrière-plan pour les apps non essentielles.",
+    "category": "battery"
+  },
+  {
+    "problem_id": "prob_bluetooth_10",
+    "problem_fr": "Impossible d'appairer ou de connecter un appareil Bluetooth",
+    "solution": "Supprimez l'appareil de la liste Bluetooth, désactivez puis réactivez le Bluetooth, mettez l'accessoire en mode appairage et relancez la recherche.",
+    "category": "connectivity"
+  }
+]

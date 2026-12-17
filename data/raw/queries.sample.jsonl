@@ -1,0 +1,30 @@
+{"id": "q_001", "query": "lwifi kayt9ta3 bzf o makaynch lconnexion", "script": "latin", "language_mix": "darija_latin", "problem_id": "prob_wifi_01", "source": "synthetic", "validated": false}
+{"id": "q_002", "query": "الويفي كيتقطع بزاف وماكايناش الكونيكسيون", "script": "arabic", "language_mix": "darija_arabic", "problem_id": "prob_wifi_01", "source": "synthetic", "validated": false}
+{"id": "q_003", "query": "le wifi kaytconnecta mais makaynch internet 3andi", "script": "mixed", "language_mix": "fr_darija", "problem_id": "prob_wifi_01", "source": "synthetic", "validated": false}
+{"id": "q_004", "query": "lapp dyal lbanka katkrachi mli kan7elha", "script": "latin", "language_mix": "darija_latin", "problem_id": "prob_bank_02", "source": "synthetic", "validated": false}
+{"id": "q_005", "query": "تطبيق البنك كيتسد بوحدو ملي كنفتحو", "script": "arabic", "language_mix": "darija_arabic", "problem_id": "prob_bank_02", "source": "synthetic", "validated": false}
+{"id": "q_006", "query": "application bancaire katplanté f demarrage 3afakom", "script": "mixed", "language_mix": "fr_darija", "problem_id": "prob_bank_02", "source": "synthetic", "validated": false}
+{"id": "q_007", "query": "tilifoni 3amr bzf mab9ach fin nsawer", "script": "latin", "language_mix": "darija_latin", "problem_id": "prob_storage_03", "source": "synthetic", "validated": false}
+{"id": "q_008", "query": "التيليفون عامر بزاف مابقاش ليسباس للتصاور", "script": "arabic", "language_mix": "darija_arabic", "problem_id": "prob_storage_03", "source": "synthetic", "validated": false}
+{"id": "q_009", "query": "stockage dyal telephone plein mab9ach kaydir mise a jour", "script": "mixed", "language_mix": "fr_darija", "problem_id": "prob_storage_03", "source": "synthetic", "validated": false}
+{"id": "q_010", "query": "limprimante mabghatch tprimé katban hors ligne", "script": "latin", "language_mix": "darija_latin", "problem_id": "prob_printer_04", "source": "synthetic", "validated": false}
+{"id": "q_011", "query": "الطابعة مابغاتش تطبع كتبان طافية", "script": "arabic", "language_mix": "darija_arabic", "problem_id": "prob_printer_04", "source": "synthetic", "validated": false}
+{"id": "q_012", "query": "imprimante hors ligne wakha mconnectia f wifi", "script": "mixed", "language_mix": "fr_darija", "problem_id": "prob_printer_04", "source": "synthetic", "validated": false}
+{"id": "q_013", "query": "lmise a jour dyal windows b9at wa9fa f 99", "script": "latin", "language_mix": "darija_latin", "problem_id": "prob_winupdate_05", "source": "synthetic", "validated": false}
+{"id": "q_014", "query": "تحديث ويندوز بقى واقف ومابغاش يكمل", "script": "arabic", "language_mix": "darija_arabic", "problem_id": "prob_winupdate_05", "source": "synthetic", "validated": false}
+{"id": "q_015", "query": "windows update kayfchel b erreur kol mera", "script": "mixed", "language_mix": "fr_darija", "problem_id": "prob_winupdate_05", "source": "synthetic", "validated": false}
+{"id": "q_016", "query": "lpc t9il bzf kayt3atel bach ych3el", "script": "latin", "language_mix": "darija_latin", "problem_id": "prob_slowpc_06", "source": "synthetic", "validated": false}
+{"id": "q_017", "query": "البيسي ثقيل بزاف وكيتعطل باش يشعل", "script": "arabic", "language_mix": "darija_arabic", "problem_id": "prob_slowpc_06", "source": "synthetic", "validated": false}
+{"id": "q_018", "query": "mon pc t9il bezzaf f demarrage o kaybloque", "script": "mixed", "language_mix": "fr_darija", "problem_id": "prob_slowpc_06", "source": "synthetic", "validated": false}
+{"id": "q_019", "query": "nsit lmot de passe dyal lcompte o mab9itch 9ader ndkhel", "script": "latin", "language_mix": "darija_latin", "problem_id": "prob_password_07", "source": "synthetic", "validated": false}
+{"id": "q_020", "query": "نسيت المودباس ديال الكونط مابغاش يدخلني", "script": "arabic", "language_mix": "darija_arabic", "problem_id": "prob_password_07", "source": "synthetic", "validated": false}
+{"id": "q_021", "query": "j ai oublie mot de passe dyali kifach nrj3o", "script": "mixed", "language_mix": "fr_darija", "problem_id": "prob_password_07", "source": "synthetic", "validated": false}
+{"id": "q_022", "query": "makaynch ssot f lpc wakha mzid f lvolume", "script": "latin", "language_mix": "darija_latin", "problem_id": "prob_nosound_08", "source": "synthetic", "validated": false}
+{"id": "q_023", "query": "ماكاينش الصوت فالبيسي واخا زايد فالفوليم", "script": "arabic", "language_mix": "darija_arabic", "problem_id": "prob_nosound_08", "source": "synthetic", "validated": false}
+{"id": "q_024", "query": "pas de son f les ecouteurs wla haut parleur", "script": "mixed", "language_mix": "fr_darija", "problem_id": "prob_nosound_08", "source": "synthetic", "validated": false}
+{"id": "q_025", "query": "lbatterie katkhwa daghya f sa3a wa7da", "script": "latin", "language_mix": "darija_latin", "problem_id": "prob_battery_09", "source": "synthetic", "validated": false}
+{"id": "q_026", "query": "الباطري ديال التيليفون كيتخوا دغيا بزاف", "script": "arabic", "language_mix": "darija_arabic", "problem_id": "prob_battery_09", "source": "synthetic", "validated": false}
+{"id": "q_027", "query": "batterie dyal telephone katdecharja rapidement", "script": "mixed", "language_mix": "fr_darija", "problem_id": "prob_battery_09", "source": "synthetic", "validated": false}
+{"id": "q_028", "query": "lbluetooth mabghach ytl9a m3a lkit", "script": "latin", "language_mix": "darija_latin", "problem_id": "prob_bluetooth_10", "source": "synthetic", "validated": false}
+{"id": "q_029", "query": "البلوتوث مابغاش يتكونيكطا مع السماعات", "script": "arabic", "language_mix": "darija_arabic", "problem_id": "prob_bluetooth_10", "source": "synthetic", "validated": false}
+{"id": "q_030", "query": "bluetooth kaydir probleme f connexion m3a casque", "script": "mixed", "language_mix": "fr_darija", "problem_id": "prob_bluetooth_10", "source": "synthetic", "validated": false}
